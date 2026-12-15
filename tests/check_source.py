@@ -67,7 +67,7 @@ def check():
     used = set(re.findall(r'(?:text|tooltip)\s*=\s*"(na_[\w]+)"', gui))
     assert used <= localizations["english"].keys(), f"Missing GUI strings: {used - localizations['english'].keys()}"
     descriptor = (MOD / "descriptor.mod").read_text()
-    assert 'version="0.1.1"' in descriptor
+    assert 'version="0.1.5"' in descriptor
     assert 'name="Nomad Autorefill"' in descriptor
     assert "remote_file_id" not in descriptor
     assert not (MOD / "common/governments").exists(), "Unexpected government override"

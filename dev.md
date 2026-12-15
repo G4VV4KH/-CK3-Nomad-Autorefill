@@ -1,5 +1,9 @@
 # Nomad Autorefill — developer guide
 
+## 0.1.5 for CK3 1.21.2
+
+Restored warfare automation in the Military window for CK3 1.21.2. Nomadic reinforcement controls and preferences are preserved.
+
 ## 0.1.4 for CK3 1.21.1
 
 Updated the military window for CK3 1.21.1, preserving the herd and gold refill controls along with the new regiment-size and title-army checks. The release was checked by static comparison with the installed game.
